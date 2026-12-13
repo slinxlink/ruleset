@@ -4,6 +4,7 @@
   <p>为 sing-box 核心提供的 .srs 格式规则集</p>
 
   [![Release](https://img.shields.io/github/v/release/slinxlink/ruleset)](https://github.com/slinxlink/ruleset/releases)
+  [![Update](https://github.com/slinxlink/ruleset/actions/workflows/update.yml/badge.svg)](https://github.com/slinxlink/ruleset/actions/workflows/update.yml)
   [![Downloads](https://img.shields.io/github/downloads/slinxlink/ruleset/total.svg)](https://github.com/slinxlink/ruleset/releases/latest)
   [![License](https://img.shields.io/badge/license-MIT-blue.svg?longCache=true)](LICENSE)
 </div>
